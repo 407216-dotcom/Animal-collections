@@ -648,3 +648,37 @@ nav a:hover {
         font-size: 32px;
     }
 }
+
+
+.ocean-hero {
+
+    background: #d7eff8;
+}
+
+
+
+.ocean-hero h1 {
+    color: #24617b;
+}
+
+.ocean-hero p:last-child {
+    color:#527b8b;
+}
+
+
+.ocean-hero .small-heading {
+
+    color: #2996b8;
+}
+
+
+.ocean-hero + .animals-section h2 {
+
+    color: #24617b;
+}
+
+
+.ocean-hero + .animals-section .animal-image {
+
+    background: #e5f5fa;
+}
