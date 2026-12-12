@@ -467,3 +467,184 @@ nav a:hover {
     }
 
 }
+
+
+/*----Jungle-----*/
+
+.habitat-hero {
+    padding:85px 10%;
+
+    text-align: center;
+
+}
+
+
+.jungle-hero {
+    background: #d0edcf;
+}
+
+
+.habitat-hero h1 {
+
+    font-family: 'Fredoka',sans-serif;
+    font-size: clamp(45px, 7vw, 75px);
+
+    color:#315c3d;
+
+    margin-bottom: 18px;
+
+}
+
+
+
+.habitat-hero p:last-child {
+
+    max-width: 550px;
+
+    margin:auto;
+    line-height: 1.0;
+
+    color:#58705d;
+}
+
+
+.animals-section {
+
+    padding: 75px 8%;
+    text-align: center;
+
+}
+
+
+.animals-section h2 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 42px;
+
+    color: #315c3d;
+
+    margin-bottom: 12px;
+}
+
+
+
+.animal-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:25px;
+
+    margin-top: 45px;
+}
+
+
+.aimal-card {
+    background: #fffdf7;
+    border-radius: 22px;
+
+    padding:25px;
+
+    box-shadow: 0 5px 18px rgba(50, 80, 50, 0.08);
+
+    transition: 0.3s;
+}
+
+.animal-card:hover {
+
+    transform :translateY(-7px);
+}
+
+
+
+.animal-image {
+
+    height: 160px;
+    display: flex;
+
+    align-items: center;
+    justify-content: center;
+
+    background: #eaf3e3;
+
+    border-radius: 16px;
+
+    font-size:90px;
+}
+
+
+.animal-card h3 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 23px;
+
+    color:#315c3d;
+
+    margin: 18px 0 8px;
+
+}
+
+
+.animal-card p {
+
+    font-size: 14px;
+
+    color:#758477;
+
+    line-height: 1.6;
+}
+
+
+.back-home {
+    text-align: center;
+
+    padding: 20px 20px 65px;
+}
+
+
+.back-home a {
+
+    display: inline-block;
+
+    padding: 14px 25px;
+    border-radius: 30px;
+
+    background: #78b77a;
+
+    color: white;
+
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 800;
+
+    transition: 0.3s;
+}
+
+
+.back-home a:hover {
+    background: #568e5a;
+}
+
+
+@media (max-width: 850px) {
+
+    .animal-container {
+        grid-template-columns: repeat(2, 1fr);
+
+    }
+}
+
+
+
+@media (max-width: 550px) {
+
+    .animal-container {
+        grid-template-columns: 1fr;
+    }
+
+
+    .habitat-hero {
+        padding: 65px 6%;
+    }
+
+
+    .animals-section h2 {
+        font-size: 32px;
+    }
+}
