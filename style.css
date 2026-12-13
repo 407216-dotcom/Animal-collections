@@ -865,3 +865,14 @@ nav a:hover {
 
     background: #e18e27;
 }
+
+
+.fact-image {
+
+    width: 180px;
+    height: 150px;
+
+    object-fit: cover;
+    border-radius: 18px;
+    margin-bottom:15px;
+}
