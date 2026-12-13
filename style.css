@@ -1,5 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&display=swap');
-
+@import url('https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800&family=Sniglet:wght@400;800&family=Comfortaa:wght@400;500;600;700&family=M+PLUS+Rounded+1c:wght@400;500;700;800&display=swap');
 * {
     margin: 0;
     padding:0;
@@ -145,6 +144,10 @@ nav a:hover {
 
 .hero-description {
 
+    font-family: 'M PLUS Rounded 1c', sans-serif;
+    font-size: 16px;
+    font-weight: 800;
+
     max-width: 400px;
 
     font-size: 16px;
@@ -241,6 +244,10 @@ nav a:hover {
 
 
 .section-description {
+
+    font-family: 'Comfortaa', cursive;
+    font-size: 15px;
+    font-weight: 800;
 
     color: #758477;
     margin-bottom: 45px;
@@ -536,8 +543,8 @@ nav a:hover {
 }
 
 
-.aimal-card {
-    background: #fffdf7;
+.animal-card {
+    background: #f5f1cb;
     border-radius: 22px;
 
     padding:25px;
@@ -562,7 +569,7 @@ nav a:hover {
     align-items: center;
     justify-content: center;
 
-    background: #eaf3e3;
+    background: #f7f8f7;
 
     border-radius: 16px;
 
@@ -596,6 +603,8 @@ nav a:hover {
 .animal-card p {
 
     font-size: 14px;
+    font-family: 'Sniglet', cursive;
+    font-weight: 500;
 
     color:#758477;
 
