@@ -682,3 +682,40 @@ nav a:hover {
 
     background: #e5f5fa;
 }
+
+
+/*--arctic--*/
+
+.arctic-hero {
+    background: #e3efff;
+}
+
+
+
+.arctic-hero h1 {
+
+    color: #34577d;
+}
+
+
+.arctic-hero p:last-child {
+    color:#687c9c;
+
+}
+
+
+.arctic-hero .small-heading {
+    color:#649acb;
+}
+
+
+.arctic-hero + .animals-section h2 {
+
+    color: #34577d;
+}
+
+
+.arctic-hero + .animals-section .animal-image {
+
+    background: #edf5ff;
+}
