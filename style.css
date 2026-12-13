@@ -719,3 +719,149 @@ nav a:hover {
 
     background: #edf5ff;
 }
+
+
+
+/*desert*/
+
+.desert-hero {
+
+    background: #ffebcb;
+
+}
+
+.desert-hero h1 {
+
+    color: #9b642e;
+}
+
+.desert-hero p:last-child {
+    color:#987653;
+}
+
+
+.desert-hero .small-heading {
+    color:#d28b38;
+}
+
+
+.desert-hero + .animals-section h2 {
+    color:#9b642e;
+}
+
+
+.desert-hero + .animals-section .animal-image {
+
+    background :#fff2dc;
+}
+
+
+
+/*fact*/
+
+.facts-section {
+
+    padding: 85px 10%;
+    text-align: center;
+
+    background: #ffe9c8;
+}
+
+
+.facts-section .small-heading {
+
+    color: #d28b38;
+
+    margin-bottom: 15px;
+}
+
+
+.facts-sectio h2 {
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: 45px;
+
+    color:#9b642e;
+
+    margin-bottom: 12px;
+}
+
+
+
+.facts-intro {
+
+    color: #987653;
+
+    line-height: 1.8;
+
+    margin-bottom: 35px;
+
+}
+
+
+
+.fact-box {
+
+    max-width: 550px;
+
+    margin: auto;
+    padding: 35px;
+
+    background: #fffdf7;
+
+    border-radius: 25px;
+
+    box-shadow: 0 8px 25px rgba(120, 85, 40, 0.18)
+}
+
+
+
+.fact-box h3 {
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: 28px;
+
+    color: #315c3d;
+
+    margin-bottom: 12px;
+}
+
+
+
+.fact-box p {
+
+    color: #758477;
+
+    line-height: 1.8;
+    margin-bottom: 25px;
+}
+
+
+
+#nextFact {
+
+    border: none;
+    border-radius: 30px;
+    padding: 14px 28px;
+
+    background: #f2a83e;
+
+    color: white;
+
+    font-size: 13px;
+    font-weight: 800;
+
+    letter-spacing: 1px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+}
+
+
+
+#nextFact:hover {
+
+    background: #e18e27;
+}
