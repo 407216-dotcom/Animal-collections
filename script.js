@@ -3,12 +3,12 @@ const animalFacts = [
     {
         image: "assets/flamingo.jpg",
         title: "Flamingo",
-        fact: "Flamoingos are born grey. Their pink colour comes from pigmentsin their food"
+        fact: "Flamingos are born grey. Their pink colour comes from pigments in their food"
     },
 
 
     {
-        image: "s",
+        image: "assets/Elephant.jpg",
         title: "Elephants",
         fact: "Elephants can recognise themselves in mirrors"
 
@@ -16,7 +16,7 @@ const animalFacts = [
 
 
     {
-        image: "s",
+        image: "assets/Dolphin.jpg",
         title: "Dolphins",
         fact:  "Dolphins use unique whistles to identify one another"
     },
@@ -24,14 +24,14 @@ const animalFacts = [
 
 
     {
-        image: "assets/crocodile.jpg",
+        image: "assets/Crocodile.jpg",
         title: "Crocodiles",
         fact: "Crocodiles cannot stick their tongues out because it is attached to the bottom of their mouths"
     },
 
 
     {
-        image: "assets/flamingo.jpg",
+        image: "assets/wombat.jpg",
         title: "Wombats",
         fact: "They produce cube shaped poop"
     },
@@ -39,16 +39,16 @@ const animalFacts = [
 
 
     {
-        image: "assets/flamingo.jpg",
+        image: "assets/wood frog.jpg",
         title: "Wood Frogs",
-        fact: "They can survive veing partially frozen during witers"
+        fact: "They can survive being partially frozen during winters"
     },
 
 
 
 
     {
-        image: "assets/flamingo.jpg",
+        image: "assets/hummingbird.jpg",
         title: "Hummingbirds",
         fact: "They can fly backwards"
     },
@@ -56,14 +56,14 @@ const animalFacts = [
 
 
     {
-        image: "assets/flamingo.jpg",
+        image: "assets/sloth.jpg",
         title: "Sloth",
-        fact: "Sloths can hold their breath nderwater for up to 40 minutes"
+        fact: "Sloths can hold their breath underwater for up to 40 minutes"
     },
 
 
     {
-        image: "assets/flamingo.jpg",
+        image: "assets/goat.jpg",
         title: "Goats",
         fact: "Goats have rectangular pupils that give them a wide field of vision"
     },
@@ -71,44 +71,44 @@ const animalFacts = [
 
 
     {
-        image: "assets/flamingo.jpg",
+        image: "assets/zebra.jpg",
         title: "Zebra",
         fact: "Every zebra has a unique stripe pattern like a fingerprint"
     },
 
 
     {
-        image: "assets/flamingo.jpg",
+        image: "assets/immortal jellyfish.jpg",
         title: "Immortal Jellyfish",
         fact: "It can reverse its life cycle and become young again"
     },
 
 
     {
-        image: "assets/flamingo.jpg",
+        image: "assets/Tardigrade.jpg",
         title: "Tardigrade",
         fact: "It can survive exposure to outer space"
     },
 
 
     {
-        image: "assets/flamingo.jpg",
+        image: "assets/Greeland shark.jpg",
         title: "Greenland Shark",
         fact: "They can live for OVER 400 years"
     },
 
 
     {
-        image: "assets/flamingo.jpg",
+        image: "assets/vampire squid.jpg",
         title: "Vampire Squid",
         fact: "Can turn its cape like arm inside out"
     },
 
 
     {
-        image: "assets/flamingo.jpg",
+        image: "assets/blue dragon.jpg",
         title: "Blue Dragon",
-        fact: "Eats venomous creatures ad uses their stinging cells for defence"
+        fact: "Eats venomous creatures and uses their stinging cells for defence"
     }
 
 
@@ -138,7 +138,7 @@ if (nextFact) {
 
 
         factImage.src = animalFacts[currentFact].image;
-        factImage.alt = animalfacts[currentFact].title;
+        factImage.alt = animalFacts[currentFact].title;
 
         factTitle.textContent = animalFacts[currentFact].title;
 
