@@ -265,7 +265,7 @@ nav a:hover {
 
 .habitat-card {
 
-    min-height: 230px;
+    min-height: 300px;
 
     padding: 35px 15px;
 
@@ -310,26 +310,42 @@ nav a:hover {
 
 
 .jungle {
-    background: #d9edcf;
+    background-image: url("assets/jungle-card.png");
+
+    background-size: cover;
+
+    background-position: center;
+    background-repeat: no-repeat;
+
 }
 
 
 .ocean {
-    background:#d7eff8;
+    background-image: url("assets/ocean-card.png");
 
+    background-size: cover;
+    background-position: center;
 
+    background-repeat: no-repeat;
 }
-
 
 .arctic {
+    background-image: url("assets/arctic-card.png");
 
-    background:#e8e8fa;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
 }
-
 
 
 .desert {
-    background:#ffebcb;
+
+    background-image: url("assets/desert-card.png");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 }
 
 
