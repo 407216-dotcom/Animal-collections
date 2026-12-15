@@ -32,7 +32,7 @@ body {
 
     justify-content: space-between;
 
-    background: #fffdf7;
+    background: #fdeec8;
 
 }
 
@@ -96,7 +96,10 @@ nav a:hover {
 
     justify-content: space-between;
 
-    background: #e5f2d9;
+    background-image: url(assets/hero-bg.jpg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
 
     overflow: hidden;
 
@@ -117,6 +120,8 @@ nav a:hover {
 
     font-size: 13px;
     font-weight:800;
+    -webkit-text-stroke: 0.4px #000000;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
 
     letter-spacing: 3px;
     margin-bottom: 18px;
@@ -128,6 +133,8 @@ nav a:hover {
 
     font-family: 'Fredoka', sans-serif;
     font-size: clamp(55px, 7vw, 88px);
+    -webkit-text-stroke: 1.5px #000000;
+    paint-order: stroke fill;
 
     line-height: 0.98;
 
@@ -147,6 +154,8 @@ nav a:hover {
     font-family: 'M PLUS Rounded 1c', sans-serif;
     font-size: 16px;
     font-weight: 800;
+    -webkit-text-stroke: 0.4px #000000;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.35);
 
     max-width: 400px;
 
@@ -155,7 +164,7 @@ nav a:hover {
 
     margin: 25px 0 30px;
 
-    color: #58705d;
+    color: #39473c;
 }
 
 
@@ -813,7 +822,7 @@ nav a:hover {
 }
 
 
-.facts-sectio h2 {
+.facts-section h2 {
 
     font-family: 'Fredoka', sans-serif;
     font-size: 45px;
@@ -827,6 +836,10 @@ nav a:hover {
 
 .facts-intro {
 
+    font-family: 'Sniglet', cursive;
+    font-size:17px; 
+    font-weight: 400;
+
     color: #987653;
 
     line-height: 1.8;
@@ -836,19 +849,46 @@ nav a:hover {
 }
 
 
-
 .fact-box {
+    position: relative;
 
-    max-width: 550px;
+    isolation: isolate;
 
-    margin: auto;
-    padding: 35px;
+    max-width: 600px;
+    padding: 40px;
 
-    background: #fffdf7;
+    margin: 35px auto 0;
+}
 
-    border-radius: 25px;
 
-    box-shadow: 0 8px 25px rgba(120, 85, 40, 0.18)
+
+.fact-box::before {
+
+    content: "";
+
+    position: absolute;
+    inset:0;
+
+    background: url(assets/fact-bg.avif);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    opacity: 0.4;
+
+    border-radius: 35px;
+
+    z-index:-1;
+
+    box-shadow: 0 8px 25px rgba(120, 85, 40, 0.18);
+
+    border:3px solid #dfc497;
+
+}
+
+
+
+.fact-box:hover {
+    transform: translateY(-2px);
 }
 
 
@@ -867,7 +907,12 @@ nav a:hover {
 
 .fact-box p {
 
-    color: #758477;
+    font-family: 'Sniglet', cursive;
+    font-size: 17px;
+    font-weight: 400;
+
+
+    color: #283029;
 
     line-height: 1.8;
     margin-bottom: 25px;
@@ -912,4 +957,70 @@ nav a:hover {
     object-fit: cover;
     border-radius: 18px;
     margin-bottom:15px;
+    border: 4px solid #c0a678;
+}
+
+
+/*--footer--*/
+
+.footer {
+    background: #315c3d;
+    padding: 45px 8% 25px;
+    text-align: center;
+
+    color: #fff9ec;
+}
+
+
+.footer h2 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 30px;
+
+    margin-bottom: 10px;
+}
+
+
+.footer h2 span {
+    color:#f2a83e;
+}
+
+
+.footer-content > p {
+
+    font-family: 'Sniglet', cursive;
+    font-size: 15px;
+
+    color: #e5e8d6;
+}
+
+
+.footer-links {
+
+    display: flex;
+
+    justify-content: center;
+    gap: 30px;
+
+    margin: 25px 0;
+}
+
+
+
+.footer-links a {
+    color: 3fff9ec;
+    text-decoration: none;
+
+    font-size:14px;
+    font-weight:800;
+
+    transition:.3s;
+}
+
+
+
+.footer .copyright {
+    font-size: 12px;
+    opacity: .7s;
+
+    margin-top: 25px;
 }
