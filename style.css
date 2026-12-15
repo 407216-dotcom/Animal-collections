@@ -512,7 +512,10 @@ nav a:hover {
 
 
 .jungle-hero {
-    background: #d0edcf;
+    background-image: url("assets/jungle.jpg");
+    background-size: cover;
+    background-position:center;
+    background-repeat:no-repeat;
 }
 
 
@@ -698,7 +701,10 @@ nav a:hover {
 
 .ocean-hero {
 
-    background: #d7eff8;
+    background-image: url("assets/ocean.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
 }
 
 
@@ -733,7 +739,10 @@ nav a:hover {
 /*--arctic--*/
 
 .arctic-hero {
-    background: #e3efff;
+    background-image: url("assets/arctic.jpg");
+    background-size:cover;
+    background-position: center;
+    background-repeat:no-repeat;
 }
 
 
@@ -772,8 +781,10 @@ nav a:hover {
 
 .desert-hero {
 
-    background: #ffebcb;
-
+    background-image:url("assets/desert.jpg");
+    background-size:cover;
+    background-position:center;
+    background-repeat:no-repeat;
 }
 
 .desert-hero h1 {
@@ -1023,4 +1034,58 @@ nav a:hover {
     opacity: .7s;
 
     margin-top: 25px;
+}
+
+.jungle-hero h1 {
+    color:#ffffff !important;
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
+}
+
+.jungle-hero p:last-child{
+    color:#ffffff !important;
+    text-shadow:1px 1px 4px rgba(0,0,0,0.8);
+}
+
+.jungle-hero .small-heading {
+    color: #ffe28a !important;
+    text-shadow: 1px 1px 4px rgba(0,0,0,0.8);
+}
+
+.ocean-hero h1,
+.ocean-hero p:last-child {
+    color:white !important;
+}
+
+.ocean-hero .small-heading{
+    color: #ffe28a !important;
+}
+
+.arctic-hero h1,
+.arctic-hero p:last-child{
+    color:white !important;
+}
+
+.arctic-hero .small-heading{
+    color: #ffe28a !important;
+}
+
+.desert-hero h1,
+.desert-hero p:last-child{
+    color:white !important;
+}
+
+.desert-hero .small-heading{
+    color: #ffe28a !important;
+}
+
+.ocean-hero h1,
+.ocean-hero p:last-child,
+.ocean-hero .small-heading,
+.arctic-hero h1,
+.arctic-hero p:last-child,
+.arctic-hero .small-heading,
+.desert-hero h1,
+.desert-hero p:last-child,
+.desert-hero .small-heading {
+    text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
 }
