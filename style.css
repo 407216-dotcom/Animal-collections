@@ -1089,3 +1089,87 @@ nav a:hover {
 .desert-hero .small-heading {
     text-shadow: 2px 2px 5px rgba(0,0,0,0.7);
 }
+
+
+.animal-browser {
+    display: flex;
+
+    align-items:flex-start;
+    gap:25px;
+}
+
+
+.animal-container {
+    flex:1;
+    min-width:0;
+}
+
+
+.alphabet-index {
+
+    width: 45px;
+    display: flex;
+    flex-direction: column;
+
+    gap: 7px;
+    position:sticky;
+
+    top: 20px;
+}
+
+
+.alphabet-index button {
+
+    width: 38px;
+    height: 35px;
+
+    border:none;
+    border-radius: 10px;
+
+    background: #d9edcf;
+
+    color: #315c3d;
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s;
+}
+
+
+.alphabet-index button:disabled {
+
+    opacity:0.25;
+
+    cursor: not-allowed;
+
+    transform: none;
+}
+
+
+
+@media (max-width:650px) {
+
+    .animal-browser{
+        gap: 10px;
+    }
+
+
+    .alphabet-index {
+        width: 32px;
+
+        gap:5px;
+    }
+
+
+    .alphabet-index button {
+        width: 30px;
+
+        height: 30px;
+
+        font-size:12px;
+    }
+}

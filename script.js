@@ -145,3 +145,77 @@ if (nextFact) {
         factText.textContent = animalFacts[currentFact].fact;
     });
 }
+
+
+
+
+const animalContainer = document.getElementById("animalContainer");
+const alphabetIndex = document.getElementById("alphabetIndex");
+
+
+if (animalContainer && alphabetIndex) {
+
+    const animalCards = animalContainer.querySelectorAll(".animal-card");
+
+    const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+
+
+    const allButton = document.createElement("button");
+    allButton.textContent = "ALL";
+    allButton.classList.add("active");
+
+    alphabetIndex.appendChild(allButton);
+
+    allButton.addEventListener("click", () => {
+
+        animalCards.forEach(card => {
+            card.style.display = "";
+
+        });
+
+        alphabetIndex.querySelectorAll("button").forEach(button => {
+            button.classList.remove("active");
+        });
+
+        allButton.classList.add("active");
+    });
+
+
+    letters.split("").forEach(letter => {
+
+        const button = document.createElement("button");
+        button.textContent = letter;
+
+        const matchingCards = [...animalCards].filter(card => {
+            const animalName = card.querySelector("h3").textContent.trim();
+            return animalName.toUpperCase().startsWith(letter);
+        });
+
+
+        if (matchingCards.length === 0) {
+            button.disabled = true;
+        }
+
+
+        button.addEventListener("click", () => {
+
+            animalCards.forEach(card => {
+                const animalName = card.querySelector("h3").textContent.trim();
+
+                card.style.display =
+                animalName.toUpperCase().startsWith(letter)
+                ? ""
+                : "none";
+            });
+
+
+            alphabetIndex.querySelectorAll("button").forEach(button => {
+                button.classList.remove("active");
+            });
+
+            button.classList.add("active");
+        });
+
+        alphabetIndex.appendChild(button);
+    });
+}
