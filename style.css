@@ -1209,3 +1209,135 @@ nav a:hover {
 
     color: #71816d;
 }
+
+
+
+/*--darkmode--*/
+
+
+body.dark-mode {
+    background: #17251f;
+
+    color: #edf2df;
+}
+
+
+body.dark-mode .navbar {
+    background: #263b30;
+}
+
+
+.body.dark-mode .logo {
+    color: #a8d5a2;
+}
+
+
+body.dark-mode .logo span {
+
+    color:#f2bd72;
+}
+
+
+body.dark-mode .navbar a {
+
+    color: #edf2df;
+}
+
+
+body.dark-mode section {
+
+    color: #edf2df;
+}
+
+
+body.dark-mode .animal-card {
+
+    background: #2b4034;
+    color: #edf2df;
+}
+
+
+
+body.dark-mode .animal-card h3 {
+    color: #c4e5b9;
+}
+
+
+body.dark-mode .animal-card p {
+
+    color: #e0e8d9;
+}
+
+
+body.dark-mode .animal-image {
+    background: #354b3e;
+}
+
+body.dark-mode .animal-search input {
+    background: #2b4034;
+
+    border-color: #506b56;
+    color: #edf2df;
+}
+
+
+body.dark-mode .animal-search input ::placeholder {
+    color: #b5c852;
+}
+
+
+body.dark-mode .alphabet-index button {
+    background: #2b4034;
+    color: #edf2df;
+}
+
+
+
+body.dark-mode .alphabet-index button:hover,
+body.dark-mode .alphabet-index button.active {
+    background: #78a879;
+    color: white;
+}
+
+
+body.dark-mode .fact-box {
+    background: #2b4034;
+    color: #edf2df;
+}
+
+
+body.dark-mode footer {
+    background: #263b30;
+    color: #edf2df;
+}
+
+
+.theme-toggle {
+
+    border: none;
+    border-radius: 20px;
+
+    background: #f5e6b9;
+
+    color: #344a3d;
+
+    padding: 9px 13px;
+
+    font-size: 18px;
+    cursor:pointer;
+
+    transition: .3s;
+    
+}
+
+
+
+.theme-toggle:hover {
+    transform: scale(1.08);
+}
+
+
+body.dark-mode .theme-togggle {
+    background: #405b49;
+    color: #fff3cf;
+}
