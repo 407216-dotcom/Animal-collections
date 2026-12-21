@@ -227,3 +227,33 @@ if (animalContainer && alphabetIndex) {
     }
 
 }
+
+
+const themeToggle = document.getElementById("themeToggle");
+
+const savedTheme = localStorage.getItem("animalTheme");
+
+
+if (savedTheme === "dark") {
+    document.body.classList.add("dark-mode");
+
+}
+
+
+if (themeToggle) {
+
+    themeToggle.textContent =
+
+    document.body.classList.contains("dark-mode") ? "Light Mode" : "Dark Mode";
+
+
+    themeToggle.addEventListener("click", () => {
+
+        document.body.classList.toggle("dark-mode");
+
+        const isDark = document.body.classList.contains("dark-mode");
+        themeToggle.textContent = isDark ? "Light Mode" : "Dark Mode";
+
+        localStorage.setItem("animalTheme", isDark ? "dark" : "light");
+    });
+}

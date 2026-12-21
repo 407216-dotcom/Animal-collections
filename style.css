@@ -1301,13 +1301,17 @@ body.dark-mode .alphabet-index button.active {
 
 
 body.dark-mode .fact-box {
-    background: #2b4034;
     color: #edf2df;
 }
 
 
+body.dark-mode .facts-section {
+    background-color: #e9bd43;
+}
+
+
 body.dark-mode footer {
-    background: #263b30;
+    background: #27583f;
     color: #edf2df;
 }
 
@@ -1317,13 +1321,16 @@ body.dark-mode footer {
     border: none;
     border-radius: 20px;
 
-    background: #f5e6b9;
+    background: #a9ecf8b4;
 
     color: #344a3d;
 
     padding: 9px 13px;
 
-    font-size: 18px;
+    font-size: 13px;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 800px;
+
     cursor:pointer;
 
     transition: .3s;
