@@ -151,6 +151,7 @@ if (nextFact) {
 
 const animalContainer = document.getElementById("animalContainer");
 const alphabetIndex = document.getElementById("alphabetIndex");
+const animalSearch = document.getElementById("animalSearch");
 
 
 if (animalContainer && alphabetIndex) {
@@ -160,62 +161,69 @@ if (animalContainer && alphabetIndex) {
     const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 
 
+    let activeLetter = "";
+
+    function filterAnimals() {
+
+        const searchText = animalSearch ? animalSearch.ariaValueMax.toLowerCase().trim() : "";
+
+        animalCards.forEach(card => {
+            const animalName = card.querySelector("h3").textContent.trim().toLowerCase();
+
+            const matchesSearch = animalName.includes(searchText);
+            const matchesLetter = !activeLetter || animalName.startsWith(activeLetter.toLowerCase());
+
+            card.computedStyleMap.display = matchesSearch && matchesLetter ? "" : "none";
+        });
+    }
+
+
     const allButton = document.createElement("button");
     allButton.textContent = "ALL";
     allButton.classList.add("active");
 
     alphabetIndex.appendChild(allButton);
 
+
+
     allButton.addEventListener("click", () => {
 
-        animalCards.forEach(card => {
-            card.style.display = "";
-
-        });
-
+        activeLetter = "";
         alphabetIndex.querySelectorAll("button").forEach(button => {
             button.classList.remove("active");
         });
 
         allButton.classList.add("active");
+        filterAnimals();
     });
 
 
     letters.split("").forEach(letter => {
-
         const button = document.createElement("button");
         button.textContent = letter;
 
-        const matchingCards = [...animalCards].filter(card => {
-            const animalName = card.querySelector("h3").textContent.trim();
-            return animalName.toUpperCase().startsWith(letter);
-        });
+        const hasMatchingAnimal = animalCards.some(card =>
+            card.querySelector("h3").textContent.trim().toUpperCase().startsWith(letter)
+        );
 
-
-        if (matchingCards.length === 0) {
-            button.disabled = true;
-        }
-
+        if (!hasMatchingAnimal) button.disabled = true;
 
         button.addEventListener("click", () => {
-
-            animalCards.forEach(card => {
-                const animalName = card.querySelector("h3").textContent.trim();
-
-                card.style.display =
-                animalName.toUpperCase().startsWith(letter)
-                ? ""
-                : "none";
-            });
-
+            activeLetter = letter;
 
             alphabetIndex.querySelectorAll("button").forEach(button => {
                 button.classList.remove("active");
             });
 
             button.classList.add("active");
+            filterAnimals();
         });
 
         alphabetIndex.appendChild(button);
     });
+
+    if (animalSearch) {
+        animalSearch.addEventListener("input", filterAnimals);
+    }
+
 }

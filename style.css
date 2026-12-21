@@ -1126,7 +1126,7 @@ nav a:hover {
     border:none;
     border-radius: 10px;
 
-    background: #d9edcf;
+    background: #f5f1cb;
 
     color: #315c3d;
 
@@ -1172,4 +1172,38 @@ nav a:hover {
 
         font-size:12px;
     }
+}
+
+
+.animal-search input {
+
+    width: 100%;
+    padding: 15px 20px;
+
+    border-radius: 18px;
+    border: 2px solid #e5dfb5;
+
+    background:#f5f1cb;
+
+    color:#344a3d;
+
+    font-family: 'Nunito', sans-serif;
+    font-size:16px;
+
+    outline: none;
+
+    transition: .3s;
+}
+
+
+.animal-search input:focus {
+    border-color: #68b77a;
+    box-shadow: 0 0 10px rgba(120, 183, 122, .2);
+
+}
+
+
+.animal-search input::placeholder {
+
+    color: #71816d;
 }
