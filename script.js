@@ -156,7 +156,7 @@ const animalSearch = document.getElementById("animalSearch");
 
 if (animalContainer && alphabetIndex) {
 
-    const animalCards = animalContainer.querySelectorAll(".animal-card");
+    const animalCards = [...animalContainer.querySelectorAll(".animal-card")];
 
     const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
 
@@ -165,7 +165,7 @@ if (animalContainer && alphabetIndex) {
 
     function filterAnimals() {
 
-        const searchText = animalSearch ? animalSearch.ariaValueMax.toLowerCase().trim() : "";
+        const searchText = animalSearch ? animalSearch.value.toLowerCase().trim() : "";
 
         animalCards.forEach(card => {
             const animalName = card.querySelector("h3").textContent.trim().toLowerCase();
@@ -173,7 +173,7 @@ if (animalContainer && alphabetIndex) {
             const matchesSearch = animalName.includes(searchText);
             const matchesLetter = !activeLetter || animalName.startsWith(activeLetter.toLowerCase());
 
-            card.computedStyleMap.display = matchesSearch && matchesLetter ? "" : "none";
+            card.style.display = matchesSearch && matchesLetter ? "" : "none";
         });
     }
 
