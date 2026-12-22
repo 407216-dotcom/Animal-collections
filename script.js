@@ -353,6 +353,9 @@ const scoreElement = document.getElementById("score");
 const feedbackElement = document.getElementById("feedback");
 const nextQuestionButton = document.getElementById("nextQuestion");
 const quizResult = document.getElementById("quizResult");
+const finalScore = document.getElementById("finalScore");
+const resultTitle = document.getElementById("resultTitle");
+const resultMessage = document.getElementById("resultMessage");
 const quizBox = document.querySelector(".quiz-box");
 
 let currentQuestion = 0;
@@ -438,38 +441,52 @@ function checkAnswer(button, selectedAnswer) {
 
 
 function nextQuestion() {
-
     currentQuestion++;
 
     if (currentQuestion < quizQuestions.length) {
-
         showQuestion();
-
     } else {
 
-        quizBox.style.display = "none";
-        quizResult.style.display = "block";
+        showResult();
+    }
+}
 
 
-        document.getElementById("finalScore").textContent =
+function showResult() {
 
-        `You scored ${quizScore} out of ${quizQuestions.length}`;
+    document.querySelector(".quiz-box").style.display = "none";
+    quizResult.style.display = "block";
+
+    finalScore.textContent = `You scored ${quizScore} out of ${quizQuestions.length}`;
+    
+    if (quizScore >= 8) {
+        resultTitle.textContent = "WOWWW";
+        resultMessage.textContent = "Ok fine u win the bet";
+
     }
 
+    else if (quizScore >= 5) {
 
+        resultTitle.textContent = "GOOG..";
+        resultMessage = "Close to wining that bet";
+        
+    }
+
+    else {
+
+        resultTitle.textContent = "AHAHAHAHAHAH";
+        resultMessage.textContent = "Leave that bet, noob";
+    }
 }
 
 
 
 function restartQuiz() {
-
     currentQuestion = 0;
     quizScore = 0;
 
-    quizBox.style.display = "block";
+    document.querySelector(".quiz-box").style.display = "block";
     quizResult.style.display = "none";
-
-    nextQuestionButton.textContent = "Next Question";
 
     showQuestion();
 }
