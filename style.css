@@ -1348,3 +1348,192 @@ body.dark-mode .theme-togggle {
     background: #405b49;
     color: #fff3cf;
 }
+
+
+.quiz-section {
+
+    min-height: 85vh;
+
+    padding: 75px 10%;
+    background: #fff9ec;
+
+    text-align: center;
+}
+
+
+.quiz-section h1 {
+    font-family: 'Fredoka', sans-serif;
+    font-size:55px;
+
+    color:#315c3d;
+    margin-bottom: 10px;
+}
+
+
+
+.quiz-intro {
+    color: #758477;
+    margin-bottom: 35px;
+
+}
+
+
+.quiz-box,
+.quiz-result {
+    max-width: 650px;
+
+    margin:auto;
+    padding:35px;
+
+    background: #f5f1cb;
+    border-radius:25px;
+    box-shadow: 0 8px 25px rgba(50, 80, 50, 0.1);
+}
+
+
+.quiz-top {
+
+    display: flex;
+    margin-bottom:18px;
+
+    justify-content: space-between;
+
+    font-weight: 800;
+
+    color:#526b52;
+}
+
+
+.progress-bar {
+    height:10px;
+
+    background:#e1dfbd;
+    margin-bottom:30px;
+
+    border-radius: 20px;
+
+    overflow: hidden;
+}
+
+
+
+#progress {
+
+    width:0%;
+    height:100%;
+
+    background:#78b77a;
+
+    transition: .3s;
+
+}
+
+
+
+.quiz-box h2 {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 25px;
+
+    color: #315c3d;
+
+    margin-bottom: 25px;
+}
+
+
+
+.quiz-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+
+    gap:15px;
+}
+
+
+.quiz-options button {
+
+    padding: 16px;
+
+    border: 2px solid#deddb9;
+    border-radius: 15px;
+
+    background: #fff9ec;
+
+    color:#344a3d;
+
+    font-family:'Nunito', sans-serif;
+    font-size: 15px;
+    font-weight: 800;
+
+    cursor: pointer;
+
+    transition: .2s;
+}
+
+
+.quiz-options button:hover:not(:disabled) {
+
+    border-color: #78b77a;
+
+    transform:translateY(-3px);
+
+}
+
+
+
+.quiz-options button.correct {
+    background: #d5edcf;
+
+    border-color: #65a76a;
+}
+
+
+.quiz-options button.wrong {
+    background: #f5d4ca;
+    border-color: #d77d69;
+}
+
+
+.quiz-options button:disabled {
+
+    cursor: default;
+}
+
+
+#feedback {
+
+    min-height: 25px;
+    margin: 20px 0;
+
+    font-weight: 800;
+}
+
+
+#nextQuestion,
+.quiz-result button {
+    padding: 14px 27px;
+
+    border:none;
+    border-radius: 25px;
+
+    background: #78b77a;
+
+    color:white;
+
+    font-family: 'Fredoka', sans-serif;
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+
+#nextQuestion:disabled {
+    opacity: .4s;
+
+    cursor: not-allowed;
+}
+
+
+.quiz-result h2 {
+
+    font-family: 'Fredoka', sans-serif;
+}
