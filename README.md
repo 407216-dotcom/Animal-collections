@@ -41,4 +41,7 @@ Click or copy this link and you are good to go:P - https://407216-dotcom.github.
 
 I made this project to create a fun and simple way to explore animals and learn interesting things about them. I also wanted to experiment with HTML, CSS, and JavaScript while building something interactive and enjoyable.
 
+PS (The buttons of the jungle the ocean the arctic and the desert on the homepage may take very lil while to load, so be patient for around 10 secs.
+
 Hope you enjoy my Animal Collections :3
+Thank youu!
