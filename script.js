@@ -257,3 +257,95 @@ if (themeToggle) {
         localStorage.setItem("animalTheme", isDark ? "dark" : "light");
     });
 }
+
+
+
+
+const quiQuestion = [
+     
+    
+    {
+        question: "Animal that has cube-shaped poop",
+        options: ["Elephant", "Wombat", "Panda", "Koala"],
+        answer: "Wombat"
+    },
+
+
+
+    {
+        question: "Animal that can fly backwards",
+        options: ["Eagle", "Parrot", "Hummingbird", "Owl"],
+        answer: "Hummingbird"
+    },
+
+
+    {
+        question: "Animal that is known as the largest mammal",
+        options: ["Elephant", "Blue Whale", "Giraffe", "Shark"],
+        answer: "Blue Whale"
+    },
+
+
+
+    {
+
+        question: "Animal that can survive being partially frozen",
+        options: ["Wood Frog", "Crocodiles", "Tiger", "Dolphin"],
+        answer: "Wood Frog"
+    },
+
+
+
+    {
+        question: "Animal that has a unique stripe pattern",
+        options: ["Tiger", "Zaebra", "Leopard", "Cheetah"],
+        answer: "Zebra"
+    },
+
+
+
+    {
+
+        question: "Animal that can survive exposure to outer space",
+        options: ["Sloth", "Tardigrades", "Wombat", "Penguin"],
+        answer: "Tardigrades"
+    },
+
+
+
+    {
+        question: "Animal that uses unique whistles to dentofy others",
+        options: ["Dolphin", "Leopard", "Monkey", "Fox"],
+        answer: "Dolphin"
+    },
+
+
+
+    {
+        question: "Animal that can reverse its life cycle",
+        options: ["Blue Dragon", "Vampire Squids", "Immortal Jellyfish", "Sea Turtle"],
+        answer: "Immortal Jellyfish"
+    },
+
+
+    {
+        question: "Animal that can live for over 400 years",
+        options: ["Greenland Shark", "Great White Shark", "Hammerhead Shark", "Whale Shark"],
+        answer: "Greenland Shark"
+
+    }
+];
+
+
+
+const questionElement = document.getElementById("question");
+const optionsElement = document.getElementById("options");
+const questionNumber = document.getElementById("questionNumber");
+const scoreElement = document.getElementById("score");
+const feedbackElement = document.getElementById("feedback");
+const nextQuestionButton = document.getElementById("nextQuestion");
+const progressBar = document.getElementById("progress");
+const quizResult = document.getElementById("quizResult");
+const quizBox = document.querySelector(".quiz-box");
+
+
