@@ -261,7 +261,7 @@ if (themeToggle) {
 
 
 
-const quiQuestion = [
+const quizQuestions = [
      
     
     {
@@ -298,7 +298,7 @@ const quiQuestion = [
 
     {
         question: "Animal that has a unique stripe pattern",
-        options: ["Tiger", "Zaebra", "Leopard", "Cheetah"],
+        options: ["Tiger", "Zebra", "Leopard", "Cheetah"],
         answer: "Zebra"
     },
 
@@ -314,7 +314,7 @@ const quiQuestion = [
 
 
     {
-        question: "Animal that uses unique whistles to dentofy others",
+        question: "Animal that uses unique whistles to identify others",
         options: ["Dolphin", "Leopard", "Monkey", "Fox"],
         answer: "Dolphin"
     },
@@ -333,6 +333,14 @@ const quiQuestion = [
         options: ["Greenland Shark", "Great White Shark", "Hammerhead Shark", "Whale Shark"],
         answer: "Greenland Shark"
 
+    },
+
+
+    {
+
+        question: "Animal that can sleep while standing up",
+        options: ["Horse", "Rabbit", "Fox", "Penguin"],
+        answer: "Horse"
     }
 ];
 
@@ -344,8 +352,132 @@ const questionNumber = document.getElementById("questionNumber");
 const scoreElement = document.getElementById("score");
 const feedbackElement = document.getElementById("feedback");
 const nextQuestionButton = document.getElementById("nextQuestion");
-const progressBar = document.getElementById("progress");
 const quizResult = document.getElementById("quizResult");
 const quizBox = document.querySelector(".quiz-box");
 
+let currentQuestion = 0;
+let quizScore = 0;
 
+function showQuestion() {
+
+
+    const question = quizQuestions[currentQuestion];
+
+
+    questionElement.textContent = question.question;
+
+    questionNumber.textContent =
+        `Question ${currentQuestion + 1} of ${quizQuestions.length}`;
+
+    scoreElement.textContent = `Score: ${quizScore}`;
+
+    
+    optionsElement.innerHTML = "";
+    feedbackElement.textContent = "";
+
+
+    nextQuestionButton.disabled = true;
+
+    question.options.forEach(option => {
+
+        const button = document.createElement("button");
+
+        button.textContent = option;
+
+        button.addEventListener("click", () => checkAnswer(button, option));
+
+        optionsElement.appendChild(button);
+    });
+}
+
+
+
+
+function checkAnswer(button, selectedAnswer) {
+
+    const correctAnswer = quizQuestions[currentQuestion].answer;
+
+    const optionButtons = optionsElement.querySelectorAll("button");
+
+
+    optionButtons.forEach(option => {
+        option.disabled = true;
+
+        if (option.textContent === correctAnswer) {
+            option.classList.add("correct");
+        }
+    });
+
+    if (selectedAnswer === correctAnswer) {
+
+        quizScore++;
+
+        feedbackElement.textContent = "Correct PatPat";
+
+    } else {
+
+        button.classList.add("wrong");
+
+        feedbackElement.textContent =
+
+        `Oopsies no PatPat, the correct answer is ${correctAnswer}.`;
+
+    }
+
+
+    scoreElement.textContent = `Score: ${quizScore}`;
+
+    nextQuestionButton.disabled = false;
+
+    nextQuestionButton.textContent =
+
+    currentQuestion === quizQuestions.length - 1
+    ? "See Results" : "Next Question";
+}
+
+
+
+function nextQuestion() {
+
+    currentQuestion++;
+
+    if (currentQuestion < quizQuestions.length) {
+
+        showQuestion();
+
+    } else {
+
+        quizBox.style.display = "none";
+        quizResult.style.display = "block";
+
+
+        document.getElementById("finalScore").textContent =
+
+        `You scored ${quizScore} out of ${quizQuestions.length}`;
+    }
+
+
+}
+
+
+
+function restartQuiz() {
+
+    currentQuestion = 0;
+    quizScore = 0;
+
+    quizBox.style.display = "block";
+    quizResult.style.display = "none";
+
+    nextQuestionButton.textContent = "Next Question";
+
+    showQuestion();
+}
+
+
+if (questionElement && nextQuestionButton && optionsElement) {
+
+    nextQuestionButton.addEventListener("click", nextQuestion);
+
+    showQuestion();
+}
