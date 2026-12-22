@@ -21,7 +21,7 @@ It also contains a fun fact section and a trivia section.
 - CSS
 - JavaScript
 
-##How to Run
+## How to Run
 
 Click or copy this link and you are good to go:P - https://407216-dotcom.github.io/Animal-collections/
 
