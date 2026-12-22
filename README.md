@@ -15,6 +15,10 @@ It also contains a fun fact section and a trivia section.
 - If light mode hurts eyes eyes feel free to choose dark mode.
 - Test your knowledge about animals with a simple 10-question quiz and get a result based on your score.
 
+## Preview
+
+![Animal Collections Homepage](website-preview.webp)
+
 ## Built With
 
 - HTML
