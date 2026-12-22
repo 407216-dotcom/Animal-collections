@@ -21,6 +21,11 @@ It also contains a fun fact section and a trivia section.
 - CSS
 - JavaScript
 
+
+## AI Usage
+
+No AI was used except for debbuging MAJOR or complex Bugs. The templates were some made by my own hand and some were from google, no AI was used for templates.
+
 ## How to Run
 
 Click or copy this link and you are good to go:P - https://407216-dotcom.github.io/Animal-collections/
